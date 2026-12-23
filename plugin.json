@@ -1,0 +1,16 @@
+{
+  "name": "antigravity-hajimi-theme",
+  "displayName": "Hajimi-chan Theme",
+  "version": "1.0.0",
+  "description": "Unofficial community Hajimi-chan (Gemini-chan / 哈基米娘) dark UI theme plugin for Google Antigravity. Zero-injection native theme with WCAG-audited 3-pane amethyst-magenta-gold palette, 16:9 Home art, and responsive centered full-body Chat SVG.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "todm0830",
+    "url": "https://github.com/todm0830"
+  },
+  "homepage": "https://github.com/todm0830/antigravity-hajimi-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/todm0830/antigravity-hajimi-theme.git"
+  }
+}

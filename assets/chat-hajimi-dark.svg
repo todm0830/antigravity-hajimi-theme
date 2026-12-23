@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="nebTR" cx="76%" cy="22%" r="46%">
+      <stop offset="0%" stop-color="#D282FF" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#FF78C4" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#151226" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebML" cx="22%" cy="56%" r="44%">
+      <stop offset="0%" stop-color="#A678FF" stop-opacity="0.20"/>
+      <stop offset="52%" stop-color="#FF78C4" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#151226" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebBR" cx="78%" cy="74%" r="36%">
+      <stop offset="0%" stop-color="#FF78C4" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#F9CC66" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#151226" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A678FF" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#D282FF" stop-opacity="0.22"/>
+      <stop offset="68%" stop-color="#FF78C4" stop-opacity="0.19"/>
+      <stop offset="100%" stop-color="#F9CC66" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .twA { animation: twA 6.0s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .twB { animation: twB 7.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .drift { animation: driftSlow 20s ease-in-out infinite; }
+      @keyframes twA {
+        0%, 100% { opacity: 0.30; transform: scale(0.92); }
+        50% { opacity: 0.78; transform: scale(1.08); }
+      }
+      @keyframes twB {
+        0%, 100% { opacity: 0.72; transform: scale(1.06); }
+        50% { opacity: 0.22; transform: scale(0.88); }
+      }
+      @keyframes driftSlow {
+        0%, 100% { opacity: 0.80; transform: translateY(0px); }
+        50% { opacity: 1; transform: translateY(-7px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .twA, .twB, .drift { animation: none; }
+      }
+    </style>
+  </defs>
+  <rect width="1000" height="1000" fill="#151226"/>
+  <rect width="1000" height="1000" fill="url(#nebTR)"/>
+  <rect width="1000" height="1000" fill="url(#nebML)"/>
+  <rect width="1000" height="1000" fill="url(#nebBR)"/>
+  <g class="drift" fill="none">
+    <circle cx="780" cy="210" r="190" stroke="#D282FF" stroke-opacity="0.14" stroke-width="1.2" stroke-dasharray="4 8"/>
+    <circle cx="220" cy="700" r="200" stroke="#FF78C4" stroke-opacity="0.12" stroke-width="1.1" stroke-dasharray="3 9"/>
+    <path d="M60 190 C280 90 540 240 940 125" stroke="url(#beam1)" stroke-width="1.6"/>
+  </g>
+  <g class="twA">
+    <path d="M790 180 C791.6 194 795.4 197.8 809.4 199.4 C795.4 201 791.6 204.8 790 218.8 C788.4 204.8 784.6 201 770.6 199.4 C784.6 197.8 788.4 194 790 180 Z" fill="#F9CC66"/>
+    <path d="M210 240 C211.1 249 213.6 251.5 222.6 252.6 C213.6 253.7 211.1 256.2 210 265.2 C208.9 256.2 206.4 253.7 197.4 252.6 C206.4 251.5 208.9 249 210 240 Z" fill="#94CCFF"/>
+  </g>
+  <g class="twB">
+    <path d="M205 685 C206.3 696 209.4 699.1 220.4 700.4 C209.4 701.7 206.3 704.8 205 715.8 C203.7 704.8 200.6 701.7 189.6 700.4 C200.6 699.1 203.7 696 205 685 Z" fill="#FF78C4"/>
+    <circle cx="840" cy="430" r="1.9" fill="#D282FF"/>
+    <circle cx="178" cy="390" r="1.9" fill="#F9CC66"/>
+  </g>
+</svg>

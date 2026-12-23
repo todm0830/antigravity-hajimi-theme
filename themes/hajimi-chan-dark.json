@@ -1,0 +1,62 @@
+{
+  "id": "hajimi-chan-dark",
+  "label": "Hajimi-chan",
+  "mode": "dark",
+  "seeds": {
+    "background": "#151226",
+    "foreground": "#F6F2FF",
+    "primary": "#E08CFF",
+    "primaryForeground": "#140B22",
+    "codeForeground": "#B6D8FF",
+    "sidebar": "#110E20",
+    "card": "#221D3B",
+    "homeGlow": "#E08CFF5C",
+    "border": "#C79CFF56",
+    "cardBorder": "#FF96D468",
+    "link": "#94CCFF",
+    "success": "#6BEBC2",
+    "warning": "#F9CC66",
+    "error": "#FF749A",
+    "sidebarStrong": "#0D0A18",
+    "cardStrong": "#2C254D",
+    "borderStrong": "#DCBFFF82",
+    "cardBorderStrong": "#FFB6E290"
+  },
+  "syntax": {
+    "comment": "#A49AC9",
+    "punctuation": "#CBC2EC",
+    "property": "#9AD0FF",
+    "deleted": "#FF749A",
+    "inserted": "#6BEBC2",
+    "tag": "#FF8AC8",
+    "constant": "#F9CC66",
+    "number": "#F9CC66",
+    "string": "#74ECC6",
+    "attrName": "#D8B4FF",
+    "builtin": "#82E2FA",
+    "operator": "#C3B8F2",
+    "variable": "#F4F0FF",
+    "attrValue": "#74ECC6",
+    "keyword": "#FF92D0",
+    "function": "#94CCFF",
+    "className": "#D4A8FF",
+    "regex": "#FBB284"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-hajimi-dark.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-hajimi-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    },
+    "chatColumn": {
+      "src": "assets/chat-col-hajimi-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
